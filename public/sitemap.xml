@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Placeholder domain: https://wecharging.com
+  When the real domain is confirmed, replace the domain here and in robots.txt,
+  and set VITE_SITE_URL in .env (drives in-app canonical/hreflang/og tags).
+  Each page is listed once (loc = English URL) with en / ko / x-default
+  alternates, covering all 16 localized URLs.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://wecharging.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://wecharging.com/product</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/product"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko/product"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/product"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wecharging.com/technology</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/technology"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko/technology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/technology"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wecharging.com/industries</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/industries"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko/industries"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/industries"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wecharging.com/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/about"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/about"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wecharging.com/contact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/contact"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko/contact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/contact"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wecharging.com/privacy-policy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko/privacy-policy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/privacy-policy"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://wecharging.com/terms-of-service</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wecharging.com/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://wecharging.com/ko/terms-of-service"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wecharging.com/terms-of-service"/>
+    <lastmod>2025-05-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
